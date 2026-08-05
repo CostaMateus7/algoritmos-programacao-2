@@ -1,41 +1,45 @@
-# Módulo 1 – Atividade
+# Módulo 1 – Manipulação de Arquivos
 
-## Disciplina
+> **Status:** ✅ Concluído  
+> **Disciplina:** Algoritmos e Programação II  
+> **Linguagem:** Python 3
 
-**Algoritmos e Programação II**
+## Descrição
 
-## Objetivo
+Esta atividade tem como objetivo desenvolver um programa em Python capaz de realizar a leitura de um arquivo de texto, substituir todas as vogais por símbolos predefinidos e gerar um novo arquivo contendo o texto codificado.
 
-Desenvolver um programa em Python capaz de realizar a leitura de um arquivo de texto, substituir todas as vogais por símbolos predefinidos e gerar um novo arquivo contendo o texto codificado.
+## Objetivos da atividade
 
-## Requisitos da atividade
+O programa desenvolvido deve ser capaz de:
 
-O programa deve:
+- Ler o conteúdo de um arquivo de texto (`musica.txt`);
+- Processar todo o texto caractere por caractere;
+- Substituir as vogais pelos símbolos definidos;
+- Solicitar ao usuário o nome do arquivo de saída;
+- Criar um novo arquivo contendo o texto codificado;
+- Informar ao usuário quando a conversão for concluída com sucesso.
 
-- Ler um arquivo de texto (`musica.txt`);
-- Processar todo o conteúdo do arquivo;
-- Substituir as vogais pelos seguintes símbolos:
+## Tabela de substituição
 
 | Vogal | Símbolo |
-|:-----:|:-------:|
+|:------:|:------:|
 | a | ! |
 | e | @ |
 | i | # |
 | o | $ |
 | u | % |
 
-- Solicitar ao usuário o nome do arquivo de saída;
-- Salvar o texto codificado em um novo arquivo;
-- Informar ao usuário que a conversão foi realizada com sucesso.
-
 ## Conceitos praticados
+
+Durante o desenvolvimento desta atividade foram aplicados os seguintes conceitos:
 
 - Manipulação de arquivos
 - Leitura de arquivos (`open`, `read`)
 - Escrita de arquivos (`write`)
 - Estruturas condicionais
-- Laços de repetição
+- Estruturas de repetição
 - Manipulação de strings
+- Entrada e saída de dados
 
 ## Estrutura do diretório
 
@@ -48,20 +52,32 @@ modulo-1/
 └── arquivo_codificado.txt
 ```
 
-> O nome do arquivo de saída pode variar de acordo com a entrada fornecida pelo usuário.
+> **Observação:** o nome do arquivo de saída pode variar, pois é informado pelo usuário durante a execução do programa.
 
 ## Como executar
 
 1. Coloque o arquivo `musica.txt` no mesmo diretório do programa.
-2. Execute:
+2. Abra o terminal na pasta do projeto.
+3. Execute o programa:
 
 ```bash
 python3 main.py
 ```
 
-3. Informe o nome do arquivo de saída quando solicitado.
-4. O programa criará um novo arquivo contendo o texto codificado.
+4. Informe o nome do arquivo de saída quando solicitado.
+5. Ao final da execução será criado um novo arquivo contendo o texto codificado.
 
-## Autor
+## Competências desenvolvidas
 
-Mateus Costa Santos
+Esta atividade permitiu praticar:
+
+- Leitura e gravação de arquivos em Python;
+- Processamento de textos;
+- Manipulação de caracteres;
+- Organização de programas utilizando boas práticas de programação.
+
+---
+
+**Autor:** Mateus Costa Santos  
+**Disciplina:** Algoritmos e Programação II  
+**Instituição:** Universidade Federal de Mato Grosso do Sul (UFMS)
