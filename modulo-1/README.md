@@ -1,4 +1,4 @@
-# Módulo 1 – Manipulação de Arquivos
+# Módulo 1 – Variáveis Compostas e Manipulação de Arquivos
 
 > **Status:** ✅ Concluído  
 > **Disciplina:** Algoritmos e Programação II  
@@ -6,23 +6,23 @@
 
 ## Descrição
 
-Esta atividade tem como objetivo desenvolver um programa em Python capaz de realizar a leitura de um arquivo de texto, substituir todas as vogais por símbolos predefinidos e gerar um novo arquivo contendo o texto codificado.
+Nesta atividade foi desenvolvido um programa em Python capaz de realizar a leitura de um arquivo de texto, substituir todas as vogais por símbolos predefinidos e gerar um novo arquivo contendo o texto codificado.
 
 ## Objetivos da atividade
 
-O programa desenvolvido deve ser capaz de:
+O programa desenvolvido é capaz de:
 
 - Ler o conteúdo de um arquivo de texto (`musica.txt`);
 - Processar todo o texto caractere por caractere;
 - Substituir as vogais pelos símbolos definidos;
 - Solicitar ao usuário o nome do arquivo de saída;
-- Criar um novo arquivo contendo o texto codificado;
+- Gerar um novo arquivo contendo o texto codificado;
 - Informar ao usuário quando a conversão for concluída com sucesso.
 
 ## Tabela de substituição
 
 | Vogal | Símbolo |
-|:------:|:------:|
+|:-----:|:-------:|
 | a | ! |
 | e | @ |
 | i | # |
@@ -47,7 +47,7 @@ Durante o desenvolvimento desta atividade foram aplicados os seguintes conceitos
 modulo-1/
 │
 ├── README.md
-├── main.py
+├── atividade-1.py
 ├── musica.txt
 └── arquivo_codificado.txt
 ```
@@ -57,21 +57,21 @@ modulo-1/
 ## Como executar
 
 1. Coloque o arquivo `musica.txt` no mesmo diretório do programa.
-2. Abra o terminal na pasta do projeto.
-3. Execute o programa:
+2. Abra o terminal na pasta do módulo.
+3. Execute:
 
 ```bash
-python3 main.py
+python3 atividade-1.py
 ```
 
 4. Informe o nome do arquivo de saída quando solicitado.
-5. Ao final da execução será criado um novo arquivo contendo o texto codificado.
+5. O programa criará um novo arquivo contendo o texto codificado.
 
 ## Competências desenvolvidas
 
 Esta atividade permitiu praticar:
 
-- Leitura e gravação de arquivos em Python;
+- Manipulação de arquivos em Python;
 - Processamento de textos;
 - Manipulação de caracteres;
 - Organização de programas utilizando boas práticas de programação.
