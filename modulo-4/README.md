@@ -6,66 +6,85 @@
 
 ## Descrição
 
-Nesta atividade foi desenvolvido um programa em Python utilizando **recursividade** para calcular a soma dos `N` primeiros números naturais.
+Nesta atividade foi desenvolvido um programa em Python utilizando **recursividade** para calcular a soma dos números naturais até um número `N` informado pelo usuário.
 
-O programa solicita ao usuário que informe um número natural positivo e utiliza uma função recursiva para calcular a soma de todos os números naturais até o valor informado.
+A solução utiliza uma função recursiva que começa a contagem em `0` e incrementa progressivamente o contador até alcançar o valor informado pelo usuário. A cada chamada da função, o valor atual do contador é acrescentado à soma. :contentReference[oaicite:1]{index=1}
 
-Como requisito da atividade, não foi utilizada nenhuma estrutura de repetição (`for` ou `while`) no programa.
+Como requisito da atividade, não foram utilizadas estruturas de repetição (`for` ou `while`).
 
 ## Objetivos da atividade
 
 O programa desenvolvido é capaz de:
 
-- Solicitar ao usuário um número natural inteiro e positivo;
+- Solicitar ao usuário um número inteiro e positivo;
+- Validar se o número informado é positivo;
 - Implementar uma função recursiva para realizar a soma;
-- Calcular a soma de todos os números naturais até o valor informado;
-- Evitar o uso de estruturas de repetição;
-- Exibir na tela o resultado da soma.
+- Percorrer os números de forma crescente, iniciando em `0`;
+- Acumular os valores até alcançar o número `N`;
+- Exibir o resultado da soma na tela.
 
-## Conceito de recursividade
+## Funcionamento da recursividade
 
-A **recursividade** é uma técnica em que uma função chama a si mesma para resolver um problema.
+A função `calcular_numeros()` utiliza três parâmetros:
 
-Para que uma função recursiva funcione corretamente, é necessário possuir:
-
-- **Caso base:** condição que determina quando a recursão deve parar;
-- **Caso recursivo:** situação em que a função chama a si mesma, aproximando-se do caso base.
-
-### Exemplo
-
-Para calcular a soma dos números de `1` até `N`:
-
-```text
-soma(N) = N + soma(N - 1)
+```python
+calcular_numeros(n, cont=0, soma=0)
 ```
 
-O processo continua até chegar ao caso base:
+- `n`: número informado pelo usuário e que representa o limite da soma;
+- `cont`: contador utilizado para percorrer os números de forma crescente;
+- `soma`: variável responsável por acumular o resultado.
+
+A cada chamada recursiva, o programa:
+
+1. Adiciona o valor atual de `cont` à variável `soma`;
+2. Incrementa `cont` em `1`;
+3. Chama novamente a função;
+4. Continua esse processo até que `cont` ultrapasse `n`.
+
+Essa lógica pode ser representada, por exemplo, para `N = 5`:
 
 ```text
-soma(1) = 1
+cont = 0 → soma = 0
+    ↓
+cont = 1 → soma = 1
+    ↓
+cont = 2 → soma = 3
+    ↓
+cont = 3 → soma = 6
+    ↓
+cont = 4 → soma = 10
+    ↓
+cont = 5 → soma = 15
+    ↓
+cont = 6 → encerra
 ```
 
-Por exemplo, para `N = 5`:
+Portanto:
 
 ```text
-soma(5)
-   ↓
-5 + soma(4)
-       ↓
-    4 + soma(3)
-            ↓
-         3 + soma(2)
-                 ↓
-              2 + soma(1)
-                      ↓
-                     1
+0 + 1 + 2 + 3 + 4 + 5 = 15
 ```
 
-Resultado:
+## Caso base e caso recursivo
 
-```text
-5 + 4 + 3 + 2 + 1 = 15
+A função possui uma condição para tratar valores inválidos:
+
+```python
+if n <= 0:
 ```
+
+Nesse caso, o programa solicita novamente um número inteiro e positivo. :contentReference[oaicite:2]{index=2}
+
+O processo recursivo acontece enquanto:
+
+```python
+elif cont <= n:
+```
+
+Nesse trecho, o valor de `cont` é adicionado à soma, o contador é incrementado e a função chama a si mesma novamente. :contentReference[oaicite:3]{index=3}
+
+Quando `cont` deixa de satisfazer essa condição, o programa exibe o resultado e encerra a função. :contentReference[oaicite:4]{index=4}
 
 ## Conceitos praticados
 
@@ -73,27 +92,28 @@ Durante o desenvolvimento desta atividade foram aplicados os seguintes conceitos
 
 - Recursividade;
 - Funções em Python;
+- Parâmetros com valores padrão;
 - Caso base;
 - Caso recursivo;
-- Parâmetros e retorno de funções;
+- Variáveis acumuladoras;
+- Incremento de valores;
 - Entrada de dados pelo usuário;
-- Conversão de tipos;
-- Operações matemáticas;
-- Estrutura de decisão;
-- Algoritmos sem utilização de estruturas de repetição.
+- Validação de dados;
+- Retorno de funções;
+- Desenvolvimento de algoritmos sem estruturas de repetição.
 
 ## Restrição da atividade
 
-Um dos requisitos do exercício foi **não utilizar nenhum laço ou estrutura de repetição** no programa.
+A atividade determinava que **não fosse utilizado nenhum laço ou estrutura de repetição** no programa.
 
-Portanto, não foram utilizadas estruturas como:
+Por esse motivo, a repetição necessária para realizar a soma foi implementada exclusivamente por meio de **chamadas recursivas**.
+
+Não foram utilizados:
 
 ```python
 for
 while
 ```
-
-A repetição necessária para realizar a soma foi obtida exclusivamente por meio da **recursividade**.
 
 ## Estrutura do diretório
 
@@ -113,16 +133,28 @@ modulo-4/
 python3 atividade-4.py
 ```
 
-3. Informe um número natural inteiro e positivo quando solicitado.
+3. Informe um número inteiro e positivo.
 4. O programa realizará a soma de forma recursiva.
 5. O resultado será exibido na tela.
 
 ## Exemplo de execução
 
-```text
-Digite um número natural positivo: 5
+Para a entrada:
 
-A soma dos primeiros 5 números naturais é: 15
+```text
+Digite um número inteiro e positivo: 5
+```
+
+O programa realiza:
+
+```text
+0 + 1 + 2 + 3 + 4 + 5
+```
+
+E apresenta:
+
+```text
+A soma dos números de 0 até 5 é: 15
 ```
 
 ## Competências desenvolvidas
@@ -130,11 +162,12 @@ A soma dos primeiros 5 números naturais é: 15
 Esta atividade permitiu praticar:
 
 - Desenvolvimento de funções recursivas;
-- Identificação de casos base e casos recursivos;
-- Decomposição de problemas em etapas menores;
+- Compreensão do funcionamento de chamadas recursivas;
+- Utilização de parâmetros para controlar a recursão;
+- Utilização de variáveis acumuladoras;
+- Identificação de condições de parada;
 - Desenvolvimento do pensamento algorítmico;
-- Implementação de soluções sem estruturas de repetição;
-- Manipulação de parâmetros e valores de retorno em funções Python.
+- Implementação de uma solução sem estruturas de repetição.
 
 ---
 
